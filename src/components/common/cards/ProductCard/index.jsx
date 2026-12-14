@@ -38,7 +38,7 @@ const ProductCard = ({
 
             <p className='text-white text-[20px] font-bold truncate max-md:text-center'>{title}</p>
 
-            <div className='flex justify-between max-md:flex-col max-md:gap-2'>
+            <div className='flex justify-between max-md:flex-col max-md:gap-2 max-md:px-4'>
                 <ul className='flex gap-2 max-md:w-full max-md:justify-center'>
                     <CardTag title={tag1} />
                     <CardTag title={tag2} />

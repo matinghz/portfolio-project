@@ -46,7 +46,7 @@ const Header = () => {
     return (
         <div className='flex rounded-full bg-neautral-800 border
          border-neautral-600 p-2 lg:w-full justify-between items-center
-         fixed bottom-0 z-50 md:static w-[95%] md:w-full max-md:right-[2.5%] max-md:bottom-4 overflow-hidden'>
+         fixed bottom-0 z-50 md:static w-[95%] md:w-full max-md:right-[2.5%] max-sm:right-[2.5%] max-md:bottom-4 overflow-hidden'>
 
             <div className='lg:flex gap-3 hidden'>
                 <img className='size-13 rounded-full' src={logo} alt="" />
