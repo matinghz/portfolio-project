@@ -23,7 +23,7 @@ const Header = () => {
         { id: 'heroSection', title: 'درباره من', icon: UserCircleIcon },
         { id: 'myResumeSection', title: 'رزومه', icon: File01Icon },
         { id: 'productsSection', title: 'پروژه ها', icon: FigmaIcon },
-        { id: 'frequentlyQuestionsSection', title: 'پرسش های متداول', icon: HelpCircleIcon },
+        { id: 'frequentlyQuestionsSection', title: 'پرسش ها', icon: HelpCircleIcon },
         { id: 'footer', title: 'ارتباط با من', icon: HoldPhoneIcon },
     ]
 
@@ -57,7 +57,7 @@ const Header = () => {
                 </div>
             </div>
 
-            <ul className='flex gap-5 justify-between max-lg:w-full'>
+            <ul className='flex gap-5 max-md:gap-0 justify-between max-lg:w-full'>
                 {menuItems.map(item => (
                     <NavbarItem
                         key={item.id}
