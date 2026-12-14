@@ -36,10 +36,10 @@ const ProductCard = ({
                 </Swiper>
             </div>
 
-            <p className='text-white text-[20px] font-bold truncate max-md:text-center'>{title}</p>
+            <p className='text-white text-[20px] font-bold truncate max-sm:text-center'>{title}</p>
 
-            <div className='flex justify-between max-md:flex-col max-md:gap-2 max-md:px-4'>
-                <ul className='flex gap-2 max-md:w-full max-md:justify-center'>
+            <div className='flex justify-between max-sm:flex-col max-sm:gap-2 max-sm:px-4'>
+                <ul className='flex gap-2 max-sm:w-full max-sm:justify-center'>
                     <CardTag title={tag1} />
                     <CardTag title={tag2} />
                     <CardTag title={tag3} />

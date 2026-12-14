@@ -20,7 +20,7 @@ const MySkillsSection = ({id=""}) => {
             />
 
             {/* SkillCard holder */}
-            <div className='flex max-lg:flex-wrap gap-6 relative h-fit lg:h-75 overflow-y-hidden'>
+            <div className='flex max-sm:gap-3 max-lg:flex-wrap gap-6 relative h-fit lg:h-75 overflow-y-hidden'>
                 <SkillCard imgSrc={Postman} percent={"77"} title={"Postman"} />
                 <SkillCard reverse imgSrc={tailwindCss} percent={"58"} title={"Tailwind Css"} />
                 <SkillCard imgSrc={Reactimg} percent={"28"} title={"React"} />
