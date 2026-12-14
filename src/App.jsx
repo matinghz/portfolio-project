@@ -10,7 +10,7 @@ import { MyResumeSection } from './components/sections/MyResumeSection'
 function App() {
 
   return (
-    <div className='flex flex-col gap-30 pb-10'>
+    <div className='flex flex-col gap-30 max-md:gap-25 max-sm:gap-20 pb-10'>
       <HeroSection id='heroSection' />
       <MyServicesSection id='myServicesSection' />
       <MySkillsSection id='mySkillsSection' />
