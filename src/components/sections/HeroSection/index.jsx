@@ -37,7 +37,7 @@ const HeroSection = ({id=""}) => {
           <h2 className='text-[40px] text-white font-bold'>متمرکز بر طراحی کامپوننت ‌محور.</h2>
           <p className='text-[20px] text-white'>با استفاده از متدولوژی اتمیک و ساختارهای کامپوننت‌محور، ایده‌ها را به محصولات دیجیتالِ استاندارد و کاربرپسند تبدیل می‌کنم.</p>
 
-          <div className='flex max-md:flex-col sm:flex-col gap-5 pt-5'>
+          <div className='flex max-md:flex-col max-sm:flex-col gap-5 pt-5'>
             <FilledButton style='secondary' title={"دریافت مشاوره رایگان"} size='lg' />
             <FilledButton style='outline' title={"مشاهده نمونه کارها"} size='lg' />
           </div>

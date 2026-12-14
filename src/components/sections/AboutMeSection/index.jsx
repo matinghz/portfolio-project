@@ -34,7 +34,7 @@ const AboutMeSection = ({id=""}) => {
                         title={"همکاری با من"}
                         rightIcon={Agreement02Icon}
                         style='primary'
-                        customeStyle={'w-fit'}
+                        customeStyle={'w-fit max-sm:w-full'}
                     />
                 </div>
             </div>
