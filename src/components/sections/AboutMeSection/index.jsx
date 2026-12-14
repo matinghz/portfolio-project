@@ -39,8 +39,8 @@ const AboutMeSection = ({id=""}) => {
                 </div>
             </div>
 
-            <div className='w-full sm:w-[75%] lg:w-109.75 h-142.5 relative'>
-                <img src={aboutMeImg} alt="" className='w-full h-full' />
+            <div className='w-full sm:w-[75%] max-sm:h-fit lg:w-109.75 h-142.5 relative'>
+                <img src={aboutMeImg} alt="" className='w-full h-full max-sm:h-118.25' />
 
                 {/* badge */}
                 <div
