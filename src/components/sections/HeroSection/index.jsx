@@ -31,7 +31,7 @@ const HeroSection = ({id=""}) => {
             wrapper="h4"
             cursor={true}
             repeat={Infinity}
-            className='text-[32px] text-white'
+            className='text-[32px] text-white max-sm:h-24'
           />
 
           <h2 className='text-[40px] text-white font-bold'>متمرکز بر طراحی کامپوننت ‌محور.</h2>

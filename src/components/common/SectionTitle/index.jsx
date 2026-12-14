@@ -10,7 +10,7 @@ const SectionTitle = ({ shortTitle, sectionTitle, direction = "center" }) => {
             <span className='text-primary-600 text-[16px]'>
                 {shortTitle}
             </span>
-            <h2 className='text-white text-2xl'>
+            <h2 className='text-white text-2xl max-sm:text-center'>
                 {sectionTitle}
             </h2>
         </div>
