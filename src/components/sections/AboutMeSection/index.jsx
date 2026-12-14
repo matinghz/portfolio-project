@@ -6,9 +6,9 @@ import { Agreement02Icon } from '@hugeicons/core-free-icons'
 import aboutMeImg from '../../../assets/img/aboutMe.png';
 import aboutMeBadgeImg from '../../../assets/img/aboutMeBadge.png';
 
-const AboutMeSection = () => {
+const AboutMeSection = ({id=""}) => {
     return (
-        <div className='flex flex-col lg:flex-row px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15 items-center lg:justify-between'>
+        <div id={id} className='flex flex-col lg:flex-row px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15 items-center lg:justify-between'>
             <div className='flex flex-col gap-3 w-full lg:w-[60%]'>
                 <SectionTitle
                     direction='right'

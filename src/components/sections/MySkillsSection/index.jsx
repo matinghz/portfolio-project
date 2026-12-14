@@ -11,9 +11,9 @@ import Figma from "../../../assets/img/mySkills/figma.png";
 import { DescCard } from '../../common/cards/DescCard';
 
 
-const MySkillsSection = () => {
+const MySkillsSection = ({id=""}) => {
     return (
-        <div className='flex flex-col px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15'>
+        <div id={id} className='flex flex-col px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15'>
             <SectionTitle
                 shortTitle={"تخصص‌ های من"}
                 sectionTitle={"مهارت‌ های کلیدی من برای ساختن تجربه‌ های موفق"}

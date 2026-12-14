@@ -4,9 +4,9 @@ import { ServiceCard } from '../../common/cards/ServiceCard'
 import { CanvasIcon, ChartRadarIcon, CheckListIcon, PencilEdit02Icon, WebDesign01Icon } from '@hugeicons/core-free-icons'
 import { SkillCard } from '../../common/cards/SkillCard'
 
-const MyServicesSection = () => {
+const MyServicesSection = ({id=""}) => {
   return (
-    <div className='flex flex-col px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15'>
+    <div id={id} className='flex flex-col px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15'>
       <SectionTitle
         shortTitle={"طراحی سفارشی"}
         sectionTitle={"خلق محصولات منحصر به‌ فرد ، متناسب با نیاز های شما"}

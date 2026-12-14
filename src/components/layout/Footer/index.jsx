@@ -2,9 +2,9 @@ import React from 'react'
 import { SocialIcon } from '../../common/SocialIcon'
 import { Call02Icon, DribbbleIcon, InstagramIcon, Linkedin02Icon, TelegramIcon } from '@hugeicons/core-free-icons'
 
-const Footer = () => {
+const Footer = ({ id = "footer" }) => {
   return (
-    <div className='px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20'>
+    <div id={id} className='px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20'>
       <ul className='flex flex-col sm:flex-row sm:flex-wrap xl:flex-row
        gap-6 xl:gap-0 p-0 md:p-4 xl:p-6 justify-between lg:justify-end xl:justify-between rounded-[40px] xl:rounded-full
         md:bg-neautral-800 border md:border-neautral-600 items-center

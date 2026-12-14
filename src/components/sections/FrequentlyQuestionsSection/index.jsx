@@ -2,9 +2,9 @@ import React from 'react'
 import { SectionTitle } from '../../common/SectionTitle'
 import { QusetionBoxCard } from '../../common/cards/QusetionBoxCard'
 
-const FrequentlyQuestionsSection = () => {
+const FrequentlyQuestionsSection = ({id=""}) => {
     return (
-        <div className='flex flex-col px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15'>
+        <div id={id} className='flex flex-col px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15'>
             <SectionTitle
                 shortTitle={"پرسش های متداول"}
                 sectionTitle={"پاسخ به ابهامات رایج درباره نحوه همکاری و فرآیند طراحی من"}

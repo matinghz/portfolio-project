@@ -5,14 +5,14 @@ import { FilledButton } from '../../common/buttons/FilledButton'
 import persona from '../../../assets/img/headerImg2.png';
 import { TypeAnimation } from 'react-type-animation';
 
-const HeroSection = () => {
+const HeroSection = ({id=""}) => {
   return (
-    <div className='w-full flex flex-col gap-20 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 pt-6 pb-20 relative overflow-hidden'>
+    <div id='heroSection' className='w-full flex flex-col gap-20 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 pt-6 pb-20 relative overflow-hidden'>
       <Header />
 
       <div className='flex flex-col lg:flex-row justify-between items-center gap-20'>
         {/* blue circle shade effect */}
-        <div className="absolute -left-56 top-40 w-186.5 h-186.5 rounded-full bg-[#1E5EFF]/50 blur-[89px] pointer-events-none" />
+        <div className="max-md:hidden absolute -left-56 top-40 w-186.5 h-186.5 rounded-full bg-[#1E5EFF]/50 blur-[89px] pointer-events-none" />
         {/* blue circle shade effect end */}
 
         {/* right side texts */}
@@ -37,7 +37,7 @@ const HeroSection = () => {
           <h2 className='text-[40px] text-white font-bold'>متمرکز بر طراحی کامپوننت ‌محور.</h2>
           <p className='text-[20px] text-white'>با استفاده از متدولوژی اتمیک و ساختارهای کامپوننت‌محور، ایده‌ها را به محصولات دیجیتالِ استاندارد و کاربرپسند تبدیل می‌کنم.</p>
 
-          <div className='flex max-md:justify-between gap-5 pt-5'>
+          <div className='flex max-md:flex-col gap-5 pt-5'>
             <FilledButton style='secondary' title={"دریافت مشاوره رایگان"} size='lg' />
             <FilledButton style='outline' title={"مشاهده نمونه کارها"} size='lg' />
           </div>

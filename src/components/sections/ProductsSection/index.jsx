@@ -29,9 +29,9 @@ import beautyShop3 from '../../../assets/img/products/beautyShop/mobile.png';
 
 
 
-const ProductsSection = () => {
+const ProductsSection = ({id=""}) => {
     return (
-        <div className='flex flex-col px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15'>
+        <div id={id} className='flex flex-col px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15'>
             <SectionTitle
                 shortTitle={"نمونه کار"}
                 sectionTitle={"مجموعه ای از پروژه های خلاقانه بازاری"}

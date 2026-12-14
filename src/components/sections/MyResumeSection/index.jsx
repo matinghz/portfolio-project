@@ -4,9 +4,9 @@ import { SectionTitle } from '../../common/SectionTitle'
 import Mortarboard02Icon from '@hugeicons/core-free-icons/Mortarboard02Icon'
 import LicenseIcon from '@hugeicons/core-free-icons/LicenseIcon'
 
-const MyResumeSection = () => {
+const MyResumeSection = ({id=""}) => {
     return (
-        <div className='flex flex-col px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15'>
+        <div id={id} className='flex flex-col px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 gap-15'>
             <SectionTitle
                 shortTitle={"رزومه من"}
                 sectionTitle={"نگاهی به تجربه‌های حرفه‌ای، دانش آکادمیک و مدارک معتبرم"}

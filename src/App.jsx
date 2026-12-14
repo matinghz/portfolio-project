@@ -11,14 +11,14 @@ function App() {
 
   return (
     <div className='flex flex-col gap-30 pb-10'>
-      <HeroSection />
-      <MyServicesSection />
-      <MySkillsSection />
-      <MyResumeSection />
-      <ProductsSection />
-      <FrequentlyQuestionsSection />
-      <AboutMeSection />
-      <Footer />
+      <HeroSection id='heroSection' />
+      <MyServicesSection id='myServicesSection' />
+      <MySkillsSection id='mySkillsSection' />
+      <MyResumeSection id='myResumeSection' />
+      <ProductsSection id='productsSection' />
+      <FrequentlyQuestionsSection id='frequentlyQuestionsSection' />
+      <AboutMeSection id='aboutMeSection' />
+      <Footer id='footer' />
     </div>
   )
 }

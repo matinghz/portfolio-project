@@ -4,6 +4,7 @@ body {
   background-color: #18181b;
   font-family: "Estedad";
   direction: rtl;
+  scroll-behavior: smooth !important;
 }
 
 @font-face {
