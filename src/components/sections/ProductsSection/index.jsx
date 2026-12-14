@@ -103,7 +103,7 @@ const ProductsSection = ({id=""}) => {
                     tag2='ریسپانسیو'
                     tag3='فروشگاهی'
                     linkValue='https://www.figma.com/design/Az4EXEXUnOCkqXDV2ITvc5/Khanoumi-ReDesign?node-id=0-1&t=4ax10zBn5Ojy7ClI-1'
-                />z
+                />
             </div>
             {/* productList end */}
 
